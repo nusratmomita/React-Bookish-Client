@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+.roboto-condensed-font {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}
