@@ -5,11 +5,11 @@ import Header from "../Components/Header"
 const Root = () => {
     return (
         <div>
-            <Header></Header>
+            <Header/>
             <div className="min-h-screen">
-                <Outlet></Outlet>
+                <Outlet/>
             </div>
-            <Footer></Footer>
+            <Footer/>
         </div>
     )
 }

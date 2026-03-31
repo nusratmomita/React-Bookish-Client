@@ -8,3 +8,7 @@
   font-weight: normal;
   font-style: normal;
 }
+
+.logoutIcon:hover{
+  color: #2D336B;
+}
