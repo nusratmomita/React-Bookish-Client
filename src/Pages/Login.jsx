@@ -43,13 +43,13 @@ const Login = () => {
     }
 
     return (
-        <div className="winky-rough-regular min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 mt-30">
+        <div className="winky-rough-regular min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
             <div className="w-full max-w-md">
                 <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
                     {/* Form Section */}
                     <div className="p-8 sm:p-10">
                         <div className="mb-8 text-center">
-                            <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#2D336B] to-[#5a5f9e] rounded-full mb-4">
+                            <div className="inline-flex items-center justify-center w-16 h-16 bg-linear-to-br from-[#2D336B] to-[#5a5f9e] rounded-full mb-4">
                                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                                 </svg>

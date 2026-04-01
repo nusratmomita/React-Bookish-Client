@@ -5,6 +5,9 @@ import DashboardRoot from "../Root/DashboardRoot";
 import Dashboard from "../Pages/dashboard/dashboard";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
+import AllBooks from "../Pages/AllBooks";
+import AddBooks from "../Pages/AddBooks";
+import MyBooks from "../Pages/MyBooks";
 
 
 export const router = createBrowserRouter([
@@ -14,8 +17,20 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                loader: () => fetch("/items.json"),
+                loader: () => fetch("/items.json").then((res)=>res.json()),
                 Component: Home
+            },
+            {
+                path: "/allBooks",
+                Component: AllBooks
+            },
+            {
+                path: "/addBooks",
+                Component: AddBooks
+            },
+            {
+                path: "/myBooks",
+                Component: MyBooks
             },
             {
                 path: "/login",

@@ -34,14 +34,15 @@ const Header = () => {
                             user && user?.email ?
                             <>
                                 <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All items</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/addCar">My items</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Books</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li>
                                 <li className='navLinks lg:ml-10'><NavLink to="/dashboard">Dashboard</NavLink></li>
                             </>
                             :
                             <>
                                 <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All items</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All Books</NavLink></li>
                                 <li className='navLinks lg:ml-10'><NavLink to="/login">Login</NavLink></li>
                                 <li className='navLinks lg:ml-10'><NavLink to="/register">Register</NavLink></li>
                             </>
@@ -56,14 +57,15 @@ const Header = () => {
                         user && user?.email ?
                         <>
                             <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All items</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/addCar">My items</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Books</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li>
                             <li className='navLinks lg:ml-10'><NavLink to="/dashboard">Dashboard</NavLink></li>
                         </>
                         :
                         <>
                             <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All items</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All Books</NavLink></li>
                             <li className='navLinks lg:ml-10'><NavLink to="/login">Login</NavLink></li>
                             <li className='navLinks lg:ml-10'><NavLink to="/register">Register</NavLink></li>
                         </>
@@ -71,7 +73,7 @@ const Header = () => {
                 </ul>
             </div>
             <div className="ml-10 navbar-end ">
-                <div className='hidden lg:flex  px-6 rounded-3xl  py-1 gap-2 lg:gap-4 justify-center items-center'>
+                <div className='hidden lg:flex  px-6 rounded-3xl  py-1 gap-2 lg:gap-4 justify-center Books-center'>
                     {
                         user && user?.email ?
                         <>

@@ -1,19 +1,17 @@
 import React, { Suspense } from 'react'
-import { useLoaderData, useNavigation } from 'react-router'
+import { useLoaderData } from 'react-router'
 
 function Home() {
-  const itemData = useLoaderData();
-  console.log(itemData)
+  const items = useLoaderData();
+  console.log(items);
 
-  const navigation = useNavigation();
-  if(navigation.state=== "loading"){
-    return <p>Loading...</p>
-  }
   return (
     <div>
-      {itemData.map(item => (
-        <p key={item.id}>{item.name}</p>
-      ))}
+      {
+        items.map(item => (
+          <p key={item.id}>{item.name}</p>
+        ))
+      }
     </div>
   )
 }
