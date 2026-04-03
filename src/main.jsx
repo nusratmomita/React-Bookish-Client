@@ -4,10 +4,15 @@ import { RouterProvider } from 'react-router'
 import { router } from './Routes/Routes.jsx'
 import AuthProvider from './Authentication/AuthProvider.jsx'
 import { ToastContainer } from 'react-toastify'
+import { QueryClient, QueryClientProvider} from '@tanstack/react-query'
+
+const queryClient = new QueryClient();
 
 createRoot(document.getElementById('root')).render(
-    <AuthProvider>
-        <ToastContainer></ToastContainer>
-        <RouterProvider router={router}></RouterProvider>
-    </AuthProvider>
+    <QueryClientProvider client={queryClient}>
+        <AuthProvider>
+            <ToastContainer></ToastContainer>
+            <RouterProvider router={router}></RouterProvider>
+        </AuthProvider>
+    </QueryClientProvider>
 )

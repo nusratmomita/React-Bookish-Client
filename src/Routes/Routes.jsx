@@ -6,8 +6,8 @@ import Dashboard from "../Pages/dashboard/dashboard";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import AllBooks from "../Pages/AllBooks";
-import AddBooks from "../Pages/AddBooks";
 import MyBooks from "../Pages/MyBooks";
+import AddTodos from "../Pages/AddTodos";
 
 
 export const router = createBrowserRouter([
@@ -26,7 +26,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/addBooks",
-                Component: AddBooks
+                Component: AddTodos
             },
             {
                 path: "/myBooks",

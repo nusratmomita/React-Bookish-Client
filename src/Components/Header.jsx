@@ -34,15 +34,15 @@ const Header = () => {
                             user && user?.email ?
                             <>
                                 <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Books</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Todos</NavLink></li>
+                                {/* <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li> */}
                                 <li className='navLinks lg:ml-10'><NavLink to="/dashboard">Dashboard</NavLink></li>
                             </>
                             :
                             <>
                                 <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                                <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All Books</NavLink></li>
+                                <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Todos</NavLink></li>
                                 <li className='navLinks lg:ml-10'><NavLink to="/login">Login</NavLink></li>
                                 <li className='navLinks lg:ml-10'><NavLink to="/register">Register</NavLink></li>
                             </>
@@ -57,15 +57,15 @@ const Header = () => {
                         user && user?.email ?
                         <>
                             <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Books</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Todos</NavLink></li>
+                            {/* <li className='navLinks lg:ml-10'><NavLink to="/addBooks">Add Books</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/myBooks">My Books</NavLink></li> */}
                             <li className='navLinks lg:ml-10'><NavLink to="/dashboard">Dashboard</NavLink></li>
                         </>
                         :
                         <>
                             <li className='navLinks'><NavLink to="/">Home</NavLink></li>
-                            <li className='navLinks lg:ml-10'><NavLink to="/availableCars">All Books</NavLink></li>
+                            <li className='navLinks lg:ml-10'><NavLink to="/allBooks">All Todos</NavLink></li>
                             <li className='navLinks lg:ml-10'><NavLink to="/login">Login</NavLink></li>
                             <li className='navLinks lg:ml-10'><NavLink to="/register">Register</NavLink></li>
                         </>

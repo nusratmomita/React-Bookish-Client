@@ -48,15 +48,9 @@ const DashboardRoot = () => {
                         </NavLink>
                     </li>
                     <li>
-                        <NavLink to="/dashboard/userProfile">
+                        <NavLink to="">
                         <FaUser className="dashboardNavLinks inline-block " />
                             My Profile
-                        </NavLink>
-                    </li>
-                    <li>
-                        <NavLink to="/dashboard/comparePrices">
-                        <FaChartLine className="dashboardNavLinks inline-block " />
-                            Compare Prices
                         </NavLink>
                     </li>
                 </div>
